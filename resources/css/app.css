@@ -1,0 +1,262 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #f1fdf6;
+
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 250px;
+    min-height: 100%;
+    flex-shrink: 0;
+    background: linear-gradient(180deg, #198754, #145c32);
+}
+
+/* NAV LINK */
+.nav-link {
+    color: #d1e7dd;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    background-color: rgba(255,255,255,0.1);
+    border-radius: 8px;
+    color: #fff;
+}
+
+.nav-link.active {
+    background-color: rgba(255,255,255,0.2);
+    border-radius: 8px;
+    color: #fff;
+}
+
+/* TOPBAR */
+nav.bg-white {
+    border-bottom: 1px solid #e9ecef;
+}
+
+.sidebar {
+    background: linear-gradient(180deg, #198754, #145c32);
+}
+
+/* BRAND */
+.navbar-brand-custom {
+    font-weight: 600;
+    font-size: 18px;
+    color: #198754;
+}
+
+/* CARD */
+.card {
+    border-radius: 12px;
+}
+
+/* BUTTON PRIMARY → HIJAU */
+.btn-primary {
+    background-color: #198754;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #157347;
+}
+
+.avatar-green {
+    background: linear-gradient(135deg, #198754, #20c997);
+}
+
+button.btn-success {
+    transition: 0.2s;
+}
+
+button.btn-success:hover {
+    transform: scale(1.05);
+}
+
+/* CARD */
+.profile-card {
+    border-radius: 16px;
+    background: #ffffff;
+}
+
+.avatar-wrapper {
+    position: relative;
+    width: 120px;
+    height: 120px;
+    margin: 0 auto;
+}
+
+.avatar-label {
+    cursor: pointer;
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+/* FOTO */
+.avatar-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
+
+/* DEFAULT CIRCLE */
+.avatar-circle {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: linear-gradient(135deg,#198754,#20c997);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 36px;
+}
+
+/* OVERLAY */
+.avatar-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.5);
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.avatar-wrapper:hover .avatar-overlay {
+    opacity: 1;
+}
+
+/* default (edit) */
+.btn-edit-icon {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #198754;
+    transition: color 0.2s;
+}
+
+/* hover */
+.btn-edit-icon:hover {
+    color: #157347;
+}
+
+/* mode SAVE */
+.btn-edit-icon.active {
+    color: #0d6efd; /* biru saat save */
+}
+
+.edit-field {
+    outline: none;
+    box-shadow: none;
+    cursor: default;
+}
+
+/* saat mode edit */
+.editing .edit-field {
+    border: 1px solid #dee2e6 !important;
+    background: #fff !important;
+    cursor: text;
+}
+
+.edit-field:disabled {
+    background-color: #f8f9fa;
+    cursor: not-allowed;
+}
+
+.edit-field:not(:disabled) {
+    background-color: #fff;
+    border: 1px solid #198754;
+}
+
+img.rounded-circle {
+    border: 2px solid #e9ecef;
+}
+
+.login-left{
+    background: linear-gradient(
+        135deg,
+        #198754,
+        #20c997
+    );
+}
+
+.login-right{
+    background:#f8f9fa;
+}
+
+.login-box{
+    width:100%;
+    max-width:420px;
+    padding:40px;
+}
+
+.form-control{
+    height:52px;
+    border-radius:14px;
+}
+
+.btn-login{
+    height:52px;
+    border:none;
+    border-radius:14px;
+    background:
+    linear-gradient(
+        135deg,
+        #198754,
+        #20c997
+    );
+}
+
+@media (max-width: 576px) {
+    .avatar-wrapper {
+        width: 90px;
+        height: 90px;
+    }
+
+    .avatar-circle {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 991px){
+
+    body{
+        background:#fff;
+    }
+
+    .login-card{
+        box-shadow:none !important;
+        border-radius:0;
+    }
+
+}
